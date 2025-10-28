@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título otimizado para SEO (Substitua 'Seu Nome') -->
+    <title>Dr. João Victor - Fisioterapeuta em Ribeirão Preto</title>
+    <!-- Meta Description para SEO (Substitua com suas informações) -->
+    <meta name="description" content="Fisioterapeuta especialista em Fisioterapia Esportiva e Traumato-Ortopedia em Ribeirão Preto. Mestrado na USP focado em biomecânica. Agende sua avaliação.">
+    
+    <!-- Carregando Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carregando Google Font (Inter e Playfair Display) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Carregando ícones (Lucide) -->
+    <script src="https://unpkg.com/lucide-react@latest/dist/umd/lucide.min.js"></script>
+    <style>
+        /* Aplicando a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased; /* Melhora renderização da fonte */
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Fonte serifada elegante para títulos */
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Customizando a cor primária para um tom mais sofisticado (verde escuro/petróleo) */
+        .bg-primary { background-color: #004d40; } /* Verde escuro */
+        .text-primary { color: #004d40; }
+        .border-primary { border-color: #004d40; }
+        .bg-accent { background-color: #f1f5f9; } /* Um cinza muito claro */
+        
+        /* Suavizando as transições */
+        .transition-all {
+            transition: all 0.3s ease-in-out;
+        }
+        /* Ajuste para ícones Lucide */
+        .lucide {
+            width: 1.25em; /* Ícones ligeiramente maiores */
+            height: 1.25em;
+            stroke-width: 1.5;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-700">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 border-b border-gray-200">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-3xl font-serif text-primary">
+                João Victor P. Souza
+            </div>
+            <!-- Correção: 'classid' alterado para 'id' -->
+            <div id="nav-links" class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-gray-600 hover:text-primary transition-all font-medium">Início</a>
+                <a href="#sobre" class="text-gray-600 hover:text-primary transition-all font-medium">Sobre Mim</a>
+                <a href="#servicos" class="text-gray-600 hover:text-primary transition-all font-medium">Atuação</a>
+                <a href="#contato" class="text-gray-600 hover:text-primary transition-all font-medium">Contato</a>
+            </div>
+            <div class="md:hidden">
+                <!-- Botão de Menu Mobile com melhorias de Acessibilidade (A11y) -->
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                    <span class="sr-only">Abrir menu</span> <!-- Texto para leitores de tela -->
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Menu Mobile (Oculto por padrão) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute top-full left-0 w-full">
+            <a href="#inicio" class="block px-6 py-3 text-gray-700 hover:bg-gray-100">Início</a>
+            <a href="#sobre" class="block px-6 py-3 text-gray-700 hover:bg-gray-100">Sobre Mim</a>
+            <a href="#servicos" class="block px-6 py-3 text-gray-700 hover:bg-gray-100">Atuação</a>
+            <a href="#contato" class="block px-6 py-3 text-gray-700 hover:bg-gray-100">Contato</a>
+        </div>
+    </header>
+
+    <!-- Seção Inicial (Hero) - Reformulada -->
+    <section id="inicio" class="bg-white pt-20 pb-24 md:pt-32 md:pb-32">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Coluna de Texto -->
+                <div class="w-full md:w-6/12 text-center md:text-left">
+                    <span class="text-primary font-semibold uppercase tracking-wider text-sm">Fisioterapia Avançada em Ribeirão Preto</span>
+                    <h1 class="text-5xl md:text-6xl font-serif font-bold text-gray-900 my-4">Recupere Movimento, Conquiste Performance</h1>
+                    <p class="text-lg text-gray-600 max-w-xl mx-auto md:mx-0 mb-8 leading-relaxed">
+                        Atendimento especializado em Fisioterapia Esportiva e Traumato-Ortopedia, unindo ciência (Mestrado USP) e prática clínica para sua reabilitação completa.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#contato" class="inline-block bg-primary text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-primary/90 transition-all text-center">
+                            Agendar Avaliação
+                        </a>
+                        <a href="#sobre" class="inline-block bg-transparent text-primary font-semibold py-3 px-8 rounded-lg border-2 border-primary/50 hover:bg-primary/5 transition-all text-center">
+                            Conheça Minha Abordagem
+                        </a>
+                    </div>
+                </div>
+                <!-- Coluna de Imagem -->
+                <div class="w-full md:w-6/12 flex justify-center">
+                    <img src="foto.png" alt="Foto de Perfil Profissional" class="w-full max-w-md h-auto rounded-lg shadow-xl object-cover" style="aspect-ratio: 4/5;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Diferenciais (Nova) -->
+    <section id="diferenciais" class="py-20 md:py-24 bg-accent">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left">
+                <!-- Diferencial 1 -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="bg-primary/10 text-primary p-3 rounded-full mb-4">
+                        <i data-lucide="graduation-cap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Mestrado na USP</h3>
+                    <p class="text-gray-600">
+                        Pesquisa de ponta em biomecânica femoral (USP Ribeirão Preto) aplicada diretamente em diagnósticos precisos e tratamentos eficazes.
+                    </p>
+                </div>
+                <!-- Diferencial 2 -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="bg-primary/10 text-primary p-3 rounded-full mb-4">
+                        <i data-lucide="running" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Especialização Esportiva</h3>
+                    <p class="text-gray-600">
+                        Expertise em Fisioterapia Esportiva para reabilitação e prevenção de lesões, otimizando seu retorno seguro ao esporte.
+                    </p>
+                </div>
+                <!-- Diferencial 3 -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="bg-primary/10 text-primary p-3 rounded-full mb-4">
+                        <i data-lucide="user-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Atendimento Exclusivo</h3>
+                    <p class="text-gray-600">
+                        Abordagem individualizada e focada em suas metas, garantindo um plano de tratamento único para sua necessidade.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Mim -->
+    <section id="sobre" class="py-20 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+                <!-- Imagem Ilustrativa (Placeholder) -->
+                <div class="w-full md:w-5/12">
+                    <img src="https://placehold.co/600x450/004d40/FFFFFF?text=Atendimento" alt="Ilustração de atendimento" class="rounded-lg shadow-xl w-full h-auto object-cover">
+                </div>
+                <!-- Texto "Sobre Mim" -->
+                <div class="w-full md:w-7/12">
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-6">Minha Abordagem Profissional</h2>
+                    <p class="text-lg text-gray-700 mb-5 leading-relaxed">
+                        Sou Fisioterapeuta (CREFITO: 393064-F), e minha missão é combinar a prática clínica com a vanguarda científica. Atendo em Ribeirão Preto, SP, com foco total em <strong>Traumato-Ortopedia</strong> e <strong>Fisioterapia Esportiva</strong>.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-5 leading-relaxed">
+                        A especialização em Fisioterapia Esportiva me qualifica para tratar desde atletas amadores a profissionais, compreendendo as demandas específicas de cada modalidade para uma recuperação eficiente e prevenção de novas lesões.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        O diferencial do meu trabalho está na base científica sólida, fortalecida pelo <strong>Mestrado em andamento na USP Ribeirão Preto</strong>. Minha pesquisa em <strong>biomecânica femoral</strong> me proporciona um entendimento profundo sobre a origem mecânica de diversas lesões, permitindo criar estratégias de reabilitação mais assertivas e baseadas em evidências.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Atuação (Serviços) -->
+    <section id="servicos" class="py-20 md:py-24 bg-accent">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-900">Áreas de Atuação</h2>
+                <p class="text-lg text-gray-600 mt-5 max-w-2xl mx-auto">Tratamentos especializados para sua necessidade, baseados em ciência e experiência clínica.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card 1: Fisioterapia Esportiva (Estrutura Corrigida) -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-all border border-transparent hover:border-primary/30">
+                    <div class="flex items-center mb-5">
+                        <div class="bg-primary/10 text-primary p-3 rounded-full mr-4">
+                            <i data-lucide="heart-pulse" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-primary">Fisioterapia Esportiva</h3>
+                    </div>
+                    <!-- Remoção do h3 duplicado e correção do fechamento do div -->
+                    <p class="text-gray-700 leading-relaxed">
+                        Prevenção e tratamento de lesões relacionadas ao esporte. Foco na reabilitação acelerada e segura, visando o retorno à prática esportiva com máxima performance e minimizando o risco de novas lesões.
+                    </p>
+                </div>
+
+                <!-- Card 2: Traumato-Ortopedia -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-all border border-transparent hover:border-primary/30">
+                    <div class="flex items-center mb-5">
+                        <div class="bg-primary/10 text-primary p-3 rounded-full mr-4">
+                            <i data-lucide="bone" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-primary">Fisioterapia Traumato-Ortopédica</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        Reabilitação de disfunções musculoesqueléticas, como fraturas, lesões ligamentares, tendinites, dores na coluna e pós-operatórios. Tratamento para alívio da dor e restauração da função.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Testemunhos (Nova) -->
+    <section id="testemunhos" class="py-20 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-900">O que meus pacientes dizem</h2>
+                <p class="text-lg text-gray-600 mt-5 max-w-2xl mx-auto">Resultados que transformam vidas.</p>
+            </div>
+            <div class="relative max-w-3xl mx-auto">
+                <!-- Testemunho 1 (Placeholder) -->
+                <div class="bg-accent p-8 md:p-10 rounded-lg shadow-lg text-center">
+                    <i data-lucide="quote" class="text-primary/50 w-12 h-12 mx-auto mb-4"></i>
+                    <p class="text-xl md:text-2xl font-light text-gray-800 italic leading-relaxed mb-6">
+                        "O atendimento foi um divisor de águas na minha recuperação. A abordagem detalhada e o conhecimento em biomecânica fizeram toda a diferença."
+                    </p>
+                    <p class="text-lg font-semibold text-primary">Paciente P. B.</p>
+                    <p class="text-gray-600">Atleta Amador</p>
+                </div>
+                <!-- Adicione mais testemunhos aqui, talvez num carrossel futuramente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="py-20 md:py-24 bg-primary text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Inicie sua Jornada de Recuperação</h2>
+            <p class="text-lg text-gray-200 max-w-2xl mx-auto mb-10">
+                Estou localizado em Ribeirão Preto, SP. Entre em contato para agendar sua avaliação e darmos o primeiro passo para sua reabilitação completa.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <!-- Exemplo de Contato (WhatsApp) -->
+                <a href="https://wa.me/5535997086240" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-green-500 text-white font-semibold py-3 px-10 rounded-lg shadow-md hover:bg-green-600 transition-all w-full md:w-auto text-lg">
+                    <i data-lucide="smartphone" class="mr-3"></i>
+                    Agendar pelo WhatsApp
+                </a>
+                <!-- Exemplo de Contato (Email) -->
+                <a href="drjoaovictor.fisio@gmail.com" class="flex items-center justify-center bg-white text-primary font-semibold py-3 px-10 rounded-lg shadow-md hover:bg-gray-100 transition-all w-full md:w-auto text-lg">
+                    <i data-lucide="mail" class="mr-3"></i>
+                    Enviar um E-mail
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Coluna 1: Nome e Crefito -->
+                <div>
+                    <h3 class="text-2xl font-serif text-white mb-3">Dr. João Victor</h3>
+                    <p class="text-gray-400">Fisioterapeuta Especializado</p>
+                    <p class="text-gray-500 mt-2 text-sm">CREFITO: 393064-F</p>
+                </div>
+                <!-- Coluna 2: Navegação Rápida -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-3">Navegação</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="hover:text-white transition-all">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition-all">Sobre Mim</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-all">Atuação</a></li>
+                        <li><a href="#contato" class="hover:text-white transition-all">Contato</a></li>
+                    </ul>
+                </div>
+                <!-- Coluna 3: Localização -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-3">Localização</h4>
+                    <p>Atendimento em Ribeirão Preto, SP</p>
+                    <p class="mt-2">Foco em performance e reabilitação.</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-sm">
+                <p>&copy; <span id="current-year"></span> João Victor | Fisioterapeuta. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para ícones Lucide e ano atual -->
+    <script>
+        // Inicializa os ícones Lucide
+        lucide.createIcons();
+
+        // Define o ano atual no footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Script do Menu Mobile (com A11y)
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = menuButton.querySelector('i');
+        const srText = menuButton.querySelector('span.sr-only');
+
+        menuButton.addEventListener('click', () => {
+            const isExpanded = mobileMenu.classList.toggle('hidden');
+            const newAriaExpanded = !isExpanded;
+            
+            // Atualiza ARIA
+            menuButton.setAttribute('aria-expanded', newAriaExpanded);
+            
+            // Troca o ícone do menu
+            if (newAriaExpanded) {
+                menuIcon.setAttribute('data-lucide', 'x');
+                srText.textContent = 'Fechar menu';
+            } else {
+                menuIcon.setAttribute('data-lucide', 'menu');
+                srText.textContent = 'Abrir menu';
+            }
+            lucide.createIcons(); // Recria o ícone
+        });
+
+        // Fecha o menu ao clicar em um link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuButton.setAttribute('aria-expanded', 'false');
+                menuIcon.setAttribute('data-lucide', 'menu');
+                srText.textContent = 'Abrir menu';
+                lucide.createIcons();
+            });
+        });
+    </script>
+
+</body>
+</html>
+
